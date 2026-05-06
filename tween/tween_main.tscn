@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://t5six17atq6r"]
+
+[ext_resource type="Script" uid="uid://dd58fxow5rj3o" path="res://tween/TweenTransitionTypes.cs" id="2_a41q3"]
+[ext_resource type="Texture2D" uid="uid://con6pe3wlv6uo" path="res://icon.svg" id="2_d13en"]
+
+[node name="TweenMain" type="Node2D" unique_id=1936671208]
+script = ExtResource("2_a41q3")
+AnimType = 1
+Texture = ExtResource("2_d13en")
+Duration = 1.51

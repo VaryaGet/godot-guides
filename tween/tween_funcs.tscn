@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://d2ttteug74ai2"]
+
+[ext_resource type="Script" uid="uid://xg6idw7ditvd" path="res://tween/TweenFunctions.cs" id="1_5tteh"]
+
+[node name="TweenFuncs" type="Node2D" unique_id=1566327106]
+script = ExtResource("1_5tteh")
